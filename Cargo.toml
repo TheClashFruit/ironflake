@@ -1,6 +1,13 @@
 [package]
 name = "ironflake"
 version = "1.0.0"
+authors = ["TheClashFruit"]
+readme = "README.md"
+license = "MIT"
+license-file = "LICENSE"
+repository = "https://github.com/TheClashFruit/ironflake"
+keywords = ["snowflake", "id", "unique"]
+description = "A 'simple' id generator based on twitter's snowflake ids."
 edition = "2024"
 
 [dependencies]
