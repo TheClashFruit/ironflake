@@ -1,5 +1,7 @@
 pub mod snowflake;
 
+pub use snowflake::{Snowflake, SnowflakeConfig, SnowflakeGenerator};
+
 // Tests:
 #[cfg(test)]
 mod tests {

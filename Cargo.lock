@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "snowflake-id"
+name = "ironflake"
 version = "1.0.0"
